@@ -77,55 +77,10 @@ Editable [STEP files](step) are included for every part. The [full assembly](win
 
 ## Printing
 
-Starting settings for PLA with a 0.4 mm nozzle. The parts need a print bed of at least 220 × 220 mm; the design was made with a 256 × 256 × 256 mm printer in mind.
+Everything has been designed with a 0.2mm tolerance and every part has been optimised to be printed without supports
 
-| Setting | Value |
-|---|---|
-| Layer height | 0.2 mm |
-| Walls | 6 for the chamber halves, so the pins print solid |
-| Infill | 20% gyroid |
-| Nozzle / bed | 210–220 °C / 60 °C |
-| Brim | 5 mm on the chamber halves, outside only |
 
-- **Chamber halves:** stand them on the end lip with the split face up. No supports needed.
-- **Plug and mount parts:** print as supplied. No supports needed. Ironing the top of the smooth plug gives a better surface.
-- **Other parts:** choose the orientation in your slicer and check the preview for overhangs.
-
-**Test the fit first.** Cut one pin corner and its matching hole corner out in the slicer and print just those. They should slide together by hand.
-
-## Assembly
-
-1. **Clean the parts.** Remove brims and stringing, especially from the pins, holes and window slot.
-2. **Dry-fit the chamber.** Push the two halves together with the window in place, without glue.
-3. **Fit the window.** Peel off the protective film and slide the Plexiglass into the slot in one half.
-4. **Join the chamber.** Put a thin layer of glue on the joint faces, close the halves and clamp them lightly until set. Super glue fumes can fog Plexiglass, so epoxy is safer near the window.
-5. **Build the rotating mount.** Put the rotor into the housing from the flat inner side. Fit the dial from the outside and join it with the three M3 × 10 screws. Check that it turns freely.
-6. **Add the lock screw.** Put the M3 × 8 screw into the small hole in the dial. Tightening it holds the angle.
-7. **Fit a plug.** Once the glue has set, press the smooth plug or the rotating mount into the back wall. Line its key up with the notch on the slot side.
-8. **Insert the honeycomb.** Slide it into the open end of the settling chamber until its flange touches.
-9. **Join the intake.** Hold the settling chamber against the wide end of the contraction. Close the four large brackets around the joint and fasten them with M4 screws.
-10. **Attach the chamber.** Hold it against the narrow end of the contraction and close two small brackets around the joint.
-11. **Join the fan cone.** Use the other two small brackets at the far end of the chamber.
-12. **Fit the fan.** Screw it to the fan cone so that it **blows out of the tunnel**, pulling air through the test chamber.
-13. **Check for leaks.** Cover the top slot when it isn't in use, and tape any joint that lets air in.
-
-## Using it
-
-1. Give your model a tab of about 23.8 × 4.8 × 4.8 mm to fit the slot in the rotor.
-2. Fit the model from inside the chamber and secure it with the M4 × 25 screw from the outside.
-3. Turn the dial to the angle you want and tighten the lock screw.
-4. Turn on the fan and let the flow settle for a few seconds.
-5. Add smoke or fog **at the intake**, or attach short threads (tufts) to the model, and watch through the window.
-
-**Reading the dial:** take the 5° line at or just before the long index mark. Then add 1–5° for whichever short mark lines up with a line on the dial.
-
-**Safety**
-
-- Fit a finger guard to the fan.
-- Wear eye protection if you test loose or fragile models.
-- Use smoke or fog in a ventilated room, and keep flames away from the PLA parts.
-
-## Future improvements
+## Future improvements i plan on doing
 
 The tunnel currently shows the flow but doesn't measure it. The main goal for the next version is to turn it into a measuring instrument.
 
