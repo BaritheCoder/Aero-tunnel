@@ -8,8 +8,6 @@ The design is fully modular. Each section is a separate part held in place by si
 
 I made it to be easy to print and as cheap as possible, which makes it a good fit for schools, hobbyists and anyone curious about aerodynamics.
 
-> **Status:** design complete. Air speed and flow quality have not been measured yet.
-
 ## How it works
 
 ![Exploded view](images/tunnel_exploded.png)
@@ -66,14 +64,16 @@ Editable [STEP files](step) are included for every part. The [full assembly](win
 
 | Item | Quantity | Used for |
 |---|---|---|
-| 80 mm fan and a power supply to match | 1 | Pulling air through |
+| Arctic S8038-7K fan (80 × 80 × 38 mm, 12 V, 10K RPM) | 1 | Pulling air through |
+| 12 V DC power supply, 2 A or more | 1 | Powering the fan |
+| 12 V PWM fan controller, 4-pin | 1 | Setting the fan speed |
+| M4 × 50 screw and nut | 4 | Mounting the fan |
 | M4 × 12 screw and nut | 8 | Brackets |
-| M4 screw and nut, length to suit the fan | 4 | Fan (M4 × 35 for a 25 mm thick fan) |
 | M3 × 10 screw | 3 | Joining the dial to the rotor |
 | M3 × 8 screw | 1 | Locking the angle |
 | M4 × 25 screw | 1 | Holding the model |
 | 2 mm Plexiglass, 185.6 × 98.6 mm | 1 | Window |
-| Two-part epoxy or super glue | | Chamber joint |
+| Two-part epoxy or super glue | 1 | Chamber joint |
 
 ## Printing
 
